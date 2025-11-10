@@ -2,8 +2,8 @@
 	import { PanelRightClose } from 'lucide-svelte'
 </script>
 
-<header class="flex justify-between items-center p-4">
-	<div class="flex  items-center gap-2 ">
+<header class="flex justify-between items-center p-4 border-r border-border">
+	<div class="flex items-center gap-2 ">
 		<img src="/avatar.png" alt="" class="w-10 h-10 rounded-full " />
 		<span>Jessy Barret</span>
 	</div>
